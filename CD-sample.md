@@ -1,3 +1,5 @@
+This sample is based on [DBIx::Class CD example](https://metacpan.org/source/RIBASUSHI/DBIx-Class-0.082841/examples/Schema/MyApp/Schema/Result) and **it's NOT working yet!!!**
+
 `lib/Track.pm6`
 ```perl6
 use Red;
