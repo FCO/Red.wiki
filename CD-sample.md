@@ -13,6 +13,8 @@ model Track {
    has Str     $.title    is column;
    has CD      $.cd       = .^relates: { .id == $!cd-id };
    has Artist  $.artist   = .^relates: { .id == CD.artist-id AND CD.id == $!cd-id };
+
+   ::?CLASS.^add-unique-constraint: { .cd-id, .title };
 }
 ```
 
@@ -30,6 +32,8 @@ model CD {
    has UInt             $.year        is column;
    has Artist           $.artist      = .^relates: { .id == $!artist-id };
    has Track::ResultSeq $.tracks      = .^relates: { .cd-id == $!id };
+
+   ::?CLASS.^add-unique-constraint: { .artist-id, .title };
 }
 ```
 
