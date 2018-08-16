@@ -29,6 +29,7 @@ model CD {
    has Artist           $.artist      = .^relates: { .id == $!artist-id };
    has Track::ResultSeq $.tracks      = .^relates: { .cd-id == $!id };
 }
+```
 
 `lib/Artist.pm6`
 ```perl6
