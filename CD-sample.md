@@ -11,8 +11,8 @@ model Track {
    has Uint    $.id       is column{ :id, :!nullable };
    has Uint    $.cd-id    is referencing{ CD.id };
    has Str     $.title    is column;
-   has CD      $.cd       = .^relates: { .id == $!cd-id };
-   has Artist  $.artist   = .^relates: { .id == CD.artist-id AND CD.id == $!cd-id };
+   has CD      $.cd       = .^relates: { ::?CLASS.cd-id };
+   has Artist  $.artist   = $!cd.artist;
 
    ::?CLASS.^add-unique-constraint: { .cd-id, .title };
 }
@@ -30,8 +30,8 @@ model CD {
    has UInt             $!artist-id   is referencing{ Artist.id };
    has Str              $.title       is column;
    has UInt             $.year        is column;
-   has Artist           $.artist      = .^relates: { .id == $!artist-id };
-   has Track::ResultSeq $.tracks      = .^relates: { .cd-id == $!id };
+   has Artist           $.artist      = .^relates: { ::?CLASS.artist-id }, :prefetch;
+   has Track::ResultSeq $.tracks      = .^relates: { .cd-id };
 
    ::?CLASS.^add-unique-constraint: { .artist-id, .title };
 }
@@ -45,6 +45,6 @@ use CD;
 model Artist {
    has UInt          $.id    is column{ :id, :!nullable };
    has Str           $.name  is column{ :unique, :!nullable };
-   has CD::ResultSeq $.cds   = .^relates: { .artist-id == $!id };
+   has CD::ResultSeq $.cds   = .^relates: { .artist-id };
 }
 ```
