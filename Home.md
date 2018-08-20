@@ -7,3 +7,4 @@ Some things can be working, you can find it looking at our [tests](https://githu
 ## Some topics:
 
 * [Samples](https://github.com/FCO/Red/wiki/Samples)
+* [Discussion](https://github.com/FCO/Red/wiki/Discussion)
