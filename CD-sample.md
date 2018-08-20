@@ -8,7 +8,7 @@ model CD { ... }
 model Artist { ... }
 
 model Track {
-   has Uint:D  $.id       is column{ :id };
+   has Uint    $.id       is column{ :id };
    has Uint    $.cd-id    is referencing{ CD.id };
    has Str     $.title    is column;
    has CD      $.cd       = .^relates: { ::?CLASS.cd-id };
@@ -26,7 +26,7 @@ use Track;
 model Artist { ... }
 
 model CD {
-   has UInt:D           $.id          is column{ :id };
+   has UInt             $.id          is column{ :id };
    has UInt             $!artist-id   is referencing{ Artist.id };
    has Str              $.title       is column;
    has UInt             $.year        is column;
@@ -43,7 +43,7 @@ use Red;
 use CD;
 
 model Artist {
-   has UInt:D        $.id    is column{ :id };
+   has UInt          $.id    is column{ :id };
    has Str:D         $.name  is column{ :unique };
    has CD::ResultSeq $.cds   = .^relates: { .artist-id };
 }
