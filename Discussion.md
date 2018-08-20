@@ -4,3 +4,6 @@
 * Custom inflate/deflate
    1. [trait](https://github.com/FCO/Red/wiki/trait-column-inflate-deflate)
    1. [multi transformer](https://github.com/FCO/Red/wiki/multi-transformer)
+* goal example:
+   1. ```Customer.all.grep({ .orders.price.sum > 1000 })```
+   1. ```Customer.all.grep({ .orders.map( *.price ).sum > 1000 })```
