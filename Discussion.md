@@ -7,4 +7,5 @@
 * goal example:
    1. ```Customer.all.grep({ .orders.price.sum > 1000 })```
    1. ```Customer.all.grep({ .orders.map( *.price ).sum > 1000 })```
+
    *([this commit](https://github.com/FCO/Red/commit/1297695a36c0574d587d1c1e8008851580204c96) is the beginning of the implementation of the second option)*
