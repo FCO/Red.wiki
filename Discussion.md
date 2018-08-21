@@ -1,6 +1,16 @@
 * Join
    1. [Join - fetch](https://github.com/FCO/Red/wiki/Join---fetch)
    1. [ResultSeq - prefetch](https://github.com/FCO/Red/wiki/ResultSeq-with-%60:prefetch%60)
+
+new example on [#17](https://github.com/FCO/Red/issues/17):
+```perl6
+model Artist {
+   has UInt   $.id is column{ :id };
+   has CD     @.cds is relationship{ .artist-id };
+   has Tracks @.tracks = $!cds.flatmap: *.tracks;
+}
+```
+
 * Custom inflate/deflate
    1. [trait](https://github.com/FCO/Red/wiki/trait-column-inflate-deflate)
    1. [multi transformer](https://github.com/FCO/Red/wiki/multi-transformer)
