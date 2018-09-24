@@ -1,4 +1,4 @@
-$ perl6 -Ilib -MRed -e '
+```$ perl6 -Ilib -MRed -e '
 my $*RED-DEBUG = True;
 my $*RED-DB = database "SQLite";
 model Bla {
@@ -55,3 +55,4 @@ WHERE
 ORDER BY
    id
 ===> the answer, the answer again
+```
