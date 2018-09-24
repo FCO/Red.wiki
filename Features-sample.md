@@ -1,4 +1,5 @@
-```$ perl6 -Ilib -MRed -e '
+```perl6
+use Red;
 my $*RED-DEBUG = True;
 my $*RED-DB = database "SQLite";
 model Bla {
@@ -19,7 +20,9 @@ say "===> ", Bla.^all
    .sort(*.id)
    .map({ .name })
    .join: ", ";
-'
+```
+
+```
 SQL : CREATE TABLE bla(
    id integer NOT NULL primary key,
    value integer NULL,
