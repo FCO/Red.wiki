@@ -43,8 +43,9 @@ use Red;
 use CD;
 
 model Artist {
-   has UInt  $.id    is column{ :id };
-   has Str:D $.name  is column{ :unique };
-   has CD    @.cds   is relationship{ .artist-id };
+   has UInt  $.id     is column{ :id };
+   has Str:D $.name   is column{ :unique };
+   has CD    @.cds    is relationship{ .artist-id };
+   has Track @.tracks = @!cds.flatmap: *.tracks;
 }
 ```
