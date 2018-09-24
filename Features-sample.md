@@ -2,6 +2,7 @@
 use Red;
 my $*RED-DEBUG = True;
 my $*RED-DB = database "SQLite";
+
 model Bla {
    has Int $.id is rw is column{:id, :!nullable};
    has Int $.value is rw is column;
@@ -9,8 +10,10 @@ model Bla {
 }
 
 Bla.^create-table;
+
 my $a = Bla.^create: :1id, :42value;
 Bla.^create: :2id, :42value, :name("the answer again");
+
 $a.name = "the answer";
 $a.^save;
 
@@ -19,7 +22,8 @@ say "===> ", Bla.^all
    .grep({ .id > 0 })
    .sort(*.id)
    .map({ .name })
-   .join: ", ";
+   .join: ", "
+;
 ```
 
 ```
