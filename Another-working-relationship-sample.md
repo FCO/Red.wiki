@@ -26,7 +26,10 @@ Post.^create-table;
 
 my $p  = Person.^create: :1id, :name<Fernando>;
 
+# $p.posts.create: :title<Bla>, :body<BlaBle1>; # NYI
 Post.^create: :1id, :1author-id, :title<Bla>, :body<Blable1>;
+
+# $p.posts.create: :title<Bl2>, :body<BlaBle2>; # NYI
 Post.^create: :2id, :1author-id, :title<Ble>, :body<Blable2>;
 
 say $p.posts.map: *.title
