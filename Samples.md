@@ -5,3 +5,5 @@
 * [Features Sample](https://github.com/FCO/Red/wiki/Features-Sample)
 
 * [Working relationship sample](https://github.com/FCO/Red/wiki/Working-Relationship)
+
+* [Another Working relationship sample](https://github.com/FCO/Red/wiki/Another-working-relationship-sample)
