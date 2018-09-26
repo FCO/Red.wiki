@@ -46,7 +46,7 @@ say $p.active-posts.map: *.id;
 ```
 
 
-### Output
+### Output:
 
 ```
 SQL : CREATE TABLE person(
