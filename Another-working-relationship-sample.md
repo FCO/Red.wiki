@@ -98,15 +98,14 @@ FROM
 WHERE
    author_id = 1
 (Bla Ble)
-Red::AST::Value.new(type => Bool, value => Bool::True, next => Red::AST)
 SQL : UPDATE post SET
    deleted = True
-WHERE id = 2
+WHERE id = 1
 SQL : SELECT
    id as "data"
 FROM
    post
 WHERE
    author_id = 1 AND not deleted
-(1)
+(2)
 ```
