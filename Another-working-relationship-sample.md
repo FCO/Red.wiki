@@ -11,6 +11,7 @@ model Post {
     has Str     $.body      is column;
     has Person  $.author    is relationship{ .author-id };
     has Bool    $.deleted   is column = False;
+
     method delete { $!deleted = True; self.^save }
 }
 
@@ -18,6 +19,7 @@ model Person {
     has Int  $.id            is id;
     has Str  $.name          is column;
     has Post @.posts         is relationship{ .author-id };
+
     method active-posts { @!posts.grep: not *.deleted }
 }
 
