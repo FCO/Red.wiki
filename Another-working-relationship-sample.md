@@ -13,8 +13,8 @@ model Post {
     has Bool    $.deleted   is column = False;
 
     method delete {
-      $!deleted = True;
-      self.^save
+        $!deleted = True;
+        self.^save
     }
 }
 
