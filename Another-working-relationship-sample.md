@@ -12,7 +12,10 @@ model Post {
     has Person  $.author    is relationship{ .author-id };
     has Bool    $.deleted   is column = False;
 
-    method delete { $!deleted = True; self.^save }
+    method delete {
+      $!deleted = True;
+      self.^save
+    }
 }
 
 model Person {
