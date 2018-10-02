@@ -51,7 +51,7 @@ SQL : CREATE TABLE person(
 SQL : CREATE TABLE post(
    body varchar(255) NULL,
    id integer NOT NULL primary key autoincrement,
-   author_id integer NULL,
+   author_id integer NULL references person(id),
    deleted integer NULL,
    title varchar(255) NULL
 )
