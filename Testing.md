@@ -6,7 +6,10 @@ my $*RED-DB = database "Mock";
 
 model aaa { has Int $.a is column }.^create-table;
 
-$*RED-DB = database "Mock", :should-return[{:1data}, {:2data}, {:3data}], :should-run(qq[SELECT a as "data" FROM aaa]);
+$*RED-DB = database "Mock",
+   :should-return[{:1data}, {:2data}, {:3data}],
+   :should-run(qq[SELECT a as "data" FROM aaa]
+);
 
 say aaa.^all.map: { .a }
 '
