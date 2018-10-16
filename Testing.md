@@ -1,25 +1,30 @@
-```
-$ perl6 -Ilib -MRed -e '
+```perl6
+use Red;
 
 my $*RED-DEBUG = True;
-my $*RED-DB = database "Mock";
+my $*RED-DB = database("Mock");
+
+$*RED-DB.when: :{
+   rx/select/ => [{:10data}, {:20data}, {:30data}]
+}
+
+$*RED-DB.default-return = [{data => 1}, {data => 2}, {data => 3}];
 
 model aaa { has Int $.a is column }.^create-table;
 
-$*RED-DB = database "Mock",
-   :should-return[{:1data}, {:2data}, {:3data}],
-   :should-run(qq[SELECT a as "data" FROM aaa]
-);
-
 say aaa.^all.map: { .a }
-'
+```
+
+Output:
+
+```
 SQL : CREATE TABLE aaa(
-   a varchar(255) NULL
+   a integer NULL
 )
 SQL : SELECT
    a as "data"
 FROM
    aaa
 
-(1 2 3)
+(10 20 30)
 ```
