@@ -4,11 +4,9 @@ use Red;
 my $*RED-DEBUG = True;
 my $*RED-DB = database("Mock");
 
-$*RED-DB.when: :{
-   rx/select/ => [{:10data}, {:20data}, {:30data}]
-}
+$*RED-DB.when: rx/select \s+ a/, :return[{:10data}, {:20data}, {:30data}];
 
-$*RED-DB.default-return = [{data => 1}, {data => 2}, {data => 3}];
+$*RED-DB.when: rx/select/, :throw("Error");
 
 model aaa { has Int $.a is column }.^create-table;
 
