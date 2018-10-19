@@ -1,28 +1,26 @@
 ```perl6
+use Test;
 use Red;
 
-my $*RED-DEBUG = True;
+plan 2;
+
 my $*RED-DB = database("Mock");
 
-$*RED-DB.when: rx/select \s+ a/, :return[{:10data}, {:20data}, {:30data}];
-
-$*RED-DB.when: rx/select/, :throw("Error");
+$*RED-DB.when: rx/select \s+ a/, :once, :return[{:10data}, {:20data}, {:30data}];
 
 model aaa { has Int $.a is column }.^create-table;
 
-say aaa.^all.map: { .a }
+is (10, 20, 30), aaa.^all.map({ .a }), "map is working";
+
+$*RED-DB.verify
 ```
 
 Output:
 
 ```
-SQL : CREATE TABLE aaa(
-   a integer NULL
-)
-SQL : SELECT
-   a as "data"
-FROM
-   aaa
-
-(10 20 30)
+1..2
+ok 1 - map is working
+    1..1
+    ok 1 - Query that matches 'rx/select \s+ a/' should be called 1 times and was called 1 time(s)
+ok 2 - Red Mock verify
 ```
