@@ -4,15 +4,20 @@ use Red;
 
 plan 2;
 
-my $*RED-DB = database("Mock");
+my $*RED-DB = database "Mock";
+$*RED-DB.die-on-unexpected;
 
-$*RED-DB.when: rx/select \s+ a/, :once, :return[{:10data}, {:20data}, {:30data}];
+model ExampleModel { has Int $.col is column }
 
-model aaa { has Int $.a is column }.^create-table;
+$*RED-DB.when: "create table example_model(col integer null)", :once, :return[];
 
-is (10, 20, 30), aaa.^all.map({ .a }), "map is working";
+ExampleModel.^create-table;
 
-$*RED-DB.verify
+$*RED-DB.when: rx/select \s+ col/, :once, :return[{:10data}, {:20data}, {:30data}];
+
+is (10, 20, 30), ExampleModel.^all.map({ .col }), "map is working";
+
+$*RED-DB.verify;
 ```
 
 Output:
@@ -20,7 +25,8 @@ Output:
 ```
 1..2
 ok 1 - map is working
-    1..1
-    ok 1 - Query that matches 'rx/select \s+ a/' should be called 1 times and was called 1 time(s)
+    1..2
+    ok 1 - Query 'create table example_model ( col integer null )' should be called 1 times and was called 1 time(s)
+    ok 2 - Query that matches 'rx/select \s+ col/' should be called 1 times and was called 1 time(s)
 ok 2 - Red Mock verify
 ```
