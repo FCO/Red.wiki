@@ -12,7 +12,8 @@ my $*RED-DB = database "SQLite";
 M.^create-table;
 my $*RED-DEBUG = True;
 
-say M.^all.map: { next unless .b; .a }
+say M.^all.map: { .a if .b }
+# say M.^all.map: { next unless .b; .a } # the same
 ```
 
 and that will run:
