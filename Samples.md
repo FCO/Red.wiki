@@ -9,3 +9,7 @@
 * [Another Working relationship sample](https://github.com/FCO/Red/wiki/Another-working-relationship-sample)
 
 * [Testing](https://github.com/FCO/Red/wiki/Testing)
+
+* [map/grep](https://github.com/FCO/Red/wiki/map-grep)
+
+* [case when](https://github.com/FCO/Red/wiki/Case-When)
