@@ -20,8 +20,8 @@ that runs:
 ```sql
 SELECT
    CASE 
-      WHEN not b < 10 THEN c
       WHEN b < 10 THEN a
+      ELSE c
    END
     as "data"
 FROM
