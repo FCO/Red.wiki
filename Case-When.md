@@ -1,4 +1,4 @@
-With the same idea from [better map grep](https://github.com/FCO/Red/wiki/Better-map-grep) now its possible to use CASE/WHEN directly from `.map`. For example:
+With the same idea from [map grep](https://github.com/FCO/Red/wiki/map-grep) now its possible to use CASE/WHEN directly from `.map`. For example:
 
 ```perl6
 use Red;
