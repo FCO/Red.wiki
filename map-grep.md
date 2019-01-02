@@ -1,4 +1,4 @@
-timotimo gave me a very good idea of how to make maps and greps much better (https://colabti.org/irclogger/irclogger_log/perl6?date=2018-11-12#l1058) so, now there are a branch (https://github.com/FCO/Red/tree/better-clouser-runner) with the beginning of its implementation. with this commit its now possible to do it:
+timotimo gave me a very good idea of how to make maps and greps much better (https://colabti.org/irclogger/irclogger_log/perl6?date=2018-11-12#l1058) so, with this commit its now possible to do it:
 
 ```perl6
 use Red;
