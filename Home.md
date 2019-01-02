@@ -8,4 +8,3 @@ Some things can be working, you can find it looking at our [tests](https://githu
 
 * [Samples](https://github.com/FCO/Red/wiki/Samples)
 * [Discussion](https://github.com/FCO/Red/wiki/Discussion)
-* [Branches](https://github.com/FCO/Red/wiki/Branches)
