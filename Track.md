@@ -32,7 +32,6 @@ fernando.tracks.create: :time(now - 1000);
 fernando.tracks.create: :time(now - 500);
 fernando.tracks.create: :time(now);
 
-
 say fernando.total
 ```
 
