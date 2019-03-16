@@ -1,3 +1,5 @@
+DEPRECATED 
+
 ```perl6
 Post
    .fetch({
