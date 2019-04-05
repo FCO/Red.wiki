@@ -15,3 +15,5 @@
 * [case when](https://github.com/FCO/Red/wiki/Case-When)
 
 * [time tracker](https://github.com/FCO/Red/wiki/Time-Tracker)
+
+* [classify](https://github.com/FCO/Red/wiki/Classify)
