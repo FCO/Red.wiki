@@ -17,3 +17,5 @@
 * [time tracker](https://github.com/FCO/Red/wiki/Time-Tracker)
 
 * [classify](https://github.com/FCO/Red/wiki/Classify)
+
+* [pagination](https://github.com/FCO/Red/wiki/Pagination)
