@@ -42,7 +42,6 @@ my $*RED-DB = database "SQLite";
 
 Bla.^create-table: :if-not-exists;
 
-
 my $*RED-DEBUG = True;
 
 Bla.^create(:bla(42));
