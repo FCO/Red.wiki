@@ -19,3 +19,5 @@
 * [classify](https://github.com/FCO/Red/wiki/Classify)
 
 * [pagination](https://github.com/FCO/Red/wiki/Pagination)
+
+* [create obj that will not be used/stored](https://github.com/FCO/Red/wiki/Create-obj-that-will-not-be-used-stored)
