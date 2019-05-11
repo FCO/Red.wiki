@@ -20,4 +20,6 @@
 
 * [pagination](https://github.com/FCO/Red/wiki/Pagination)
 
+* [cache](https://github.com/FCO/Red/wiki/Cache)
+
 * [create obj that will not be used/stored](https://github.com/FCO/Red/wiki/Create-obj-that-will-not-be-used-stored)
