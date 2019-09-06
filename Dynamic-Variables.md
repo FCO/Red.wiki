@@ -1,5 +1,3 @@
-# Dynamic Variables
-
 ## `$*RED-DB`
 
 This is the variable where [Red](https://github.com/FCO/Red) stores the database connection.
