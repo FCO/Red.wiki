@@ -1,0 +1,2 @@
+- [Cro::HTTP::Session::Red](https://github.com/FCO/Cro-HTTP-Session-Red)
+- [Red::Driver::Cache::Redis](https://github.com/FCO/Red-Driver-Cache-Redis)
