@@ -8,5 +8,5 @@ Some things can be working, you can find it looking at our [tests](https://githu
 
 * [Samples](https://github.com/FCO/Red/wiki/Samples)
 * [Discussion](https://github.com/FCO/Red/wiki/Discussion)
-* [How to](https://github.com/FCO/Red/wiki/How-to):
+* [How to](https://github.com/FCO/Red/wiki/How-to)
 * [Dynamic Veriables](https://github.com/FCO/Red/wiki/Dynamic-Variables)
