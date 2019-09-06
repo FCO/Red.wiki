@@ -8,5 +8,5 @@ Some things can be working, you can find it looking at our [tests](https://githu
 
 * [Samples](https://github.com/FCO/Red/wiki/Samples)
 * [Discussion](https://github.com/FCO/Red/wiki/Discussion)
-* How to:
+* [How to](https://github.com/FCO/Red/wiki/How-to):
    - [Create a new SQL command](https://github.com/FCO/Red/wiki/How-to-create-a-new-SQL-command)
