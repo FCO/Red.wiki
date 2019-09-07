@@ -1,7 +1,7 @@
 # How to
 
 - [Pagination](https://github.com/FCO/Red/wiki/How-to---Pagination)
-- [relationship]()
+- [relationship](https://github.com/FCO/Red/wiki/How-to-relationship)
 - [custom inflator/deflator]()
 
 Contributing:
