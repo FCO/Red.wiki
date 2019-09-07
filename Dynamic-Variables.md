@@ -7,11 +7,11 @@ use Red;
 my $*RED-DB = database "SQLite";
 ```
 
-Its usage will be substituted for the usage of [`red-do()`]() and/or [`red-defaults()`]()
+Its usage will be substituted for [`red-do()`]() and/or [`red-defaults()`]()
 
 ## `$*RED-DEBUG`
 
-When this variable is set to a true-ish value [Red](https://github.com/FCO/Red) will print the generated `SQL`s on the `$*OUT`.
+When this variable is set to a true-ish value [Red](https://github.com/FCO/Red) will print the generated `SQL`s to `$*OUT`.
 
 ```perl6
 my $*RED-DEBUG = True;
@@ -28,7 +28,7 @@ BIND: []
 
 ## `$*RED-DEBUG-RESPONSE`
 
-When this variable is set to a true-ish value [Red](https://github.com/FCO/Red) will print the generated response from the `SQL query` on the `$*OUT`.
+When this variable is set to a true-ish value [Red](https://github.com/FCO/Red) will print the response from the SQL query to `$*OUT`.
 
 ```perl6
 my $*RED-DEBUG-RESPONSE = True;
@@ -42,7 +42,7 @@ Output
 
 ## `$*RED-DEBUG-AST`
 
-When this variable is set to a true-ish value [Red](https://github.com/FCO/Red) will print the generated `AST` on the `$*OUT`.
+When this variable is set to a true-ish value [Red](https://github.com/FCO/Red) will print the generated `AST` to `$*OUT`.
 
 ```perl6
 my $*RED-DEBUG-AST = True;
@@ -57,7 +57,7 @@ Red::AST::Insert:
 
 ## `$*RED-COMMENT-SQL`
 
-When this variable is set to a true-ish value [Red](https://github.com/FCO/Red) will add comments about where in the code that was called on the `SQL query`.
+When this variable is set to a true-ish value [Red](https://github.com/FCO/Red) will add comments about where in the code it was called on the `SQL query`.
 
 ```perl6
 my $*RED-COMMENT-SQL = True;
