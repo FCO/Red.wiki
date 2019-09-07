@@ -11,3 +11,4 @@ To check which features are now working, check out our [tests](https://github.co
 * [How To](https://github.com/FCO/Red/wiki/How-to)
 * [Dynamic Variables](https://github.com/FCO/Red/wiki/Dynamic-Variables)
 * [Ecosystem](https://github.com/FCO/Red/wiki/Ecosystem)
+* [API deprecation](https://github.com/FCO/Red/wiki/API-Deprecation)
