@@ -1,1 +1,2 @@
 - [ResultSeq](https://github.com/FCO/Red/wiki/ResultSeq)
+- [ResultSeqSeq](https://github.com/FCO/Red/wiki/ResultSeqSeq)
