@@ -1,0 +1,1 @@
+- [ResultSeq](https://github.com/FCO/Red/wiki/ResultSeq)
