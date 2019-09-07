@@ -1,13 +1,13 @@
 Welcome to the Red wiki!
 
-Red is an `ORM` for `perl6` it's **NOT** complete yet but it's very usable.
+Red is an `ORM` for `perl6`. It's **NOT** complete yet but it's very usable.
 
-Some things can be working, you can find it looking at our [tests](https://github.com/FCO/Red/blob/master/t/02-tdd.t).
+To check which features are now working, check out our [tests](https://github.com/FCO/Red/blob/master/t/02-tdd.t).
 
 ## Some topics:
 
 * [Samples](https://github.com/FCO/Red/wiki/Samples)
 * [Discussion](https://github.com/FCO/Red/wiki/Discussion)
-* [How to](https://github.com/FCO/Red/wiki/How-to)
-* [Dynamic Veriables](https://github.com/FCO/Red/wiki/Dynamic-Variables)
+* [How To](https://github.com/FCO/Red/wiki/How-to)
+* [Dynamic Variables](https://github.com/FCO/Red/wiki/Dynamic-Variables)
 * [Ecosystem](https://github.com/FCO/Red/wiki/Ecosystem)
