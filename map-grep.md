@@ -1,4 +1,4 @@
-timotimo gave me a very good idea of how to make maps and greps much better (https://colabti.org/irclogger/irclogger_log/perl6?date=2018-11-12#l1058) so, with this commit its now possible to do it:
+timotimo gave me a very good idea of how to make maps and greps much better (https://colabti.org/irclogger/irclogger_log/perl6?date=2018-11-12#l1058) so, with this commit it's now possible to do it:
 
 ```perl6
 use Red;
