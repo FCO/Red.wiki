@@ -17,6 +17,6 @@
    - delete
    - save
 - Other methods
-   - head()
+   - head
    - elems
    - Bool
