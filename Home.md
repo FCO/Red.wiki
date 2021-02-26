@@ -1,6 +1,6 @@
 Welcome to the Red wiki!
 
-Red is an `ORM` for `perl6`. It's **NOT** complete yet but it's very usable.
+Red is an `ORM` for `Raku`. It's **NOT** complete yet but it's very usable.
 
 To check which features are now working, check out our [tests](https://github.com/FCO/Red/blob/master/t/02-tdd.t).
 
